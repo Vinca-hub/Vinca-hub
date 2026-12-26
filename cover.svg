@@ -1,11 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 208" width="1160" height="208" role="img" aria-label="Vinca — Portfolio">
-<defs>
-<linearGradient id="paper" x1="0" x2=".85" y1="0" y2=".8"><stop stop-color="#2760fb"/><stop offset="1" stop-color="#153dd6"/></linearGradient>
-<pattern id="dots" patternUnits="userSpaceOnUse" width="19" height="19"><circle cx="2" cy="2" r="1.15" fill="#c8ced9"/></pattern>
-</defs>
-<rect width="1160" height="208" fill="#f7f8fa" rx="14"/>
-<rect x="710" y="20" width="431" height="165" fill="url(#dots)"/>
-<g font-family="Arial,Helvetica,Liberation Sans,sans-serif" fill="#16181d">
-<text x="44" y="127" font-size="119" font-weight="700" letter-spacing="-7">Vinca<tspan fill="#2049ea">.</tspan></text>
-<text x="52" y="171" font-size="17" letter-spacing="5.4" font-weight="600">PORTFOLIO</text></g>
-<g stroke-linejoin="round" stroke-width="1.6"><path d="M752 140 l168 -60 145 58 -168 60 Z" fill="#f7f8fa" stroke="#515b70" transform="translate(0 -3)"/><path d="M752 131 l168 -60 145 58 -168 60 Z" fill="#f7f8fa" stroke="#515b70" transform="translate(5 -3)"/><path d="M752 122 l168 -60 145 58 -168 60 Z" fill="#f7f8fa" stroke="#515b70" transform="translate(10 -3)"/><path d="M752 113 l168 -60 145 58 -168 60 Z" fill="#f7f8fa" stroke="#515b70" transform="translate(15 -3)"/><path d="M752 104 l168 -60 145 58 -168 60 Z" fill="url(#paper)" stroke="#2049ea" transform="translate(20 -3)"/><path d="M752 95 l168 -60 145 58 -168 60 Z" fill="none" stroke="#515b70" transform="translate(25 -3)"/><path d="M752 86 l168 -60 145 58 -168 60 Z" fill="none" stroke="#515b70" transform="translate(30 -3)"/><path d="M752 77 l168 -60 145 58 -168 60 Z" fill="none" stroke="#515b70" transform="translate(35 -3)"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="145" height="54" viewBox="0 0 145 54" role="img" aria-label="Vinca.">
+  <style>text { fill: #1f2328 } @media (prefers-color-scheme: dark) { text { fill: #f0f3f6 } }</style>
+  <text x="0" y="45" font-family="Arial,Helvetica,Liberation Sans,sans-serif" font-size="54" font-weight="700" letter-spacing="-2.7">Vinca.</text>
+</svg>
