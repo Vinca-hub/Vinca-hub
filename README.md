@@ -1,18 +1,23 @@
-![Vinca · Portfolio](./cover.svg)
+![Vinca.](./cover.svg)
 
-我喜欢动手验证想法，解决身边的问题，偶尔也做点纯粹好玩的东西。
+聚焦计算药物发现与结构生物学，构建可复现、可落地的 AI Agent Skills 与科研小工具。
 
-## 精选项目
+![Python](https://img.shields.io/badge/Python-0f766e?style=flat-square&logo=python&logoColor=white)
+![Drug Discovery](https://img.shields.io/badge/Drug_Discovery-334155?style=flat-square)
+![Agent Skills](https://img.shields.io/badge/Agent_Skills-475569?style=flat-square)
 
-### 丝带流星 · 互动圣诞树
+## Agent Skills
 
-写下祝福，轻点屏幕放烟花。贺卡可以通过链接分享，也可以下载后离线打开。
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| **virtual-screening-skill** | 通用可购买小分子虚拟筛选工作流（v2.0）：证据清洗、位打包指纹索引、Vina/Vinardo 对接、PLIP 关键残基与 AF3 批量复核 | [源码](https://github.com/Vinca-hub/virtual-screening-skill) · [在线展区](https://vinca-hub.github.io/virtual-screening-skill/) |
+| **pymol-complex-studio** | 顶刊分子对接与复合物 PyMOL 美化 Skill：30 种 3D + 8 套 2D 实测风格、自由取色与胶囊/引线标注 | [源码](https://github.com/Vinca-hub/pymol-complex-studio) · [在线展区](https://vinca-hub.github.io/pymol-complex-studio/) |
 
-**实现**　把动画、音频和定制功能装进单个 HTML 文件，无需加载外部资源。
+> `virtual-screening-skill` 输出的 `handoff/` 交接包，可直接交给 `pymol-complex-studio` 完成复合物美化出图。
 
-**验证**　8 项自动化测试覆盖跨年倒计时、参数解析、离线导出等场景。
+## 研究与工具栈
 
-[在线体验](https://vinca-hub.github.io/christmas-tree/)　·　[项目源码](https://github.com/Vinca-hub/christmas-tree)　·　[测试代码](https://github.com/Vinca-hub/christmas-tree/blob/main/tests/smoke.test.mjs)　　`JavaScript` `SVG` `Canvas 2D`
+`RDKit` · `AutoDock Vina` · `AlphaFold3` · `PLIP` · `fpocket` · `PyMOL` · `Python`
 
 ---
 
