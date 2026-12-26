@@ -1,4 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="145" height="54" viewBox="0 0 145 54" role="img" aria-label="Vinca.">
-  <style>text { fill: #1f2328 } @media (prefers-color-scheme: dark) { text { fill: #f0f3f6 } }</style>
-  <text x="0" y="45" font-family="Arial,Helvetica,Liberation Sans,sans-serif" font-size="54" font-weight="700" letter-spacing="-2.7">Vinca.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" role="img" aria-label="Vinca - Computational Drug Discovery and Agent Skills">
+  <style>
+    .bg { fill: #ffffff; }
+    .title { fill: #0f172a; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif; font-size: 56px; font-weight: 700; letter-spacing: -2.2px; }
+    .dot { fill: #0f766e; }
+    .sub { fill: #64748b; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 500; letter-spacing: 0.4px; }
+    .rule { stroke: #e2e8f0; stroke-width: 1; }
+    .rule-accent { stroke: #0f766e; stroke-width: 2; stroke-linecap: round; }
+    .hex { fill: none; stroke: #cbd5e1; stroke-width: 1.4; }
+    .hex-accent { fill: none; stroke: #0f766e; stroke-width: 1.5; opacity: 0.55; }
+    .node { fill: #0f766e; opacity: 0.65; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      .title { fill: #f0f6fc; }
+      .dot { fill: #2dd4bf; }
+      .sub { fill: #8b949e; }
+      .rule { stroke: #30363d; }
+      .rule-accent { stroke: #2dd4bf; }
+      .hex { stroke: #30363d; }
+      .hex-accent { stroke: #2dd4bf; opacity: 0.45; }
+      .node { fill: #2dd4bf; opacity: 0.6; }
+    }
+  </style>
+  <rect class="bg" x="0" y="0" width="880" height="168" />
+  <!-- Minimalist wordmark -->
+  <text class="title" x="2" y="88">Vinca<tspan class="dot">.</tspan></text>
+  <text class="sub" x="4" y="122">Computational Drug Discovery  &#183;  Agent Skills  &#183;  Open Tools</text>
+  <!-- Subtle molecular hexagon motif on the right -->
+  <g transform="translate(674, 22)">
+    <polygon class="hex" points="48,10 78,27 78,61 48,78 18,61 18,27" />
+    <polygon class="hex-accent" points="108,44 138,61 138,95 108,112 78,95 78,61" />
+    <polygon class="hex" points="168,10 198,27 198,61 168,78 138,61 138,27" />
+    <circle class="node" cx="78" cy="61" r="3" />
+    <circle class="node" cx="138" cy="61" r="3" />
+    <circle class="node" cx="108" cy="112" r="2.5" />
+    <circle class="node" cx="48" cy="10" r="2.2" />
+  </g>
+  <!-- Bottom hairline -->
+  <line class="rule" x1="2" y1="154" x2="878" y2="154" />
+  <line class="rule-accent" x1="2" y1="154" x2="64" y2="154" />
 </svg>
